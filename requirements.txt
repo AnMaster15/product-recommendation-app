@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pandas
+langchain-huggingface
+langchain-pinecone
+langchain-core
+transformers[torch]
+pillow
+requests
+python-dotenv
+pinecone-client
+torch --index-url https://download.pytorch.org/whl/cpu
+sentence-transformers
+python-multipart # <-- ADD THIS LINE

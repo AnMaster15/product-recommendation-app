@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: product-recommendation-backend
+    env: docker
+    buildCommand: docker build -t product-recommendation-backend .
+    startCommand: docker run -p 8000:8000 product-recommendation-backend
+    envVars:
+      - key: PYTHONPATH
+        value: /app
+      - key: MODEL_PATH
+        value: /app/data/model.pkl
